@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.page-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 24px 80px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.gallery-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.photo-row {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.photo-thumb {
+  width: 170px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 2px;
+  background-color: #f3f4f6;
+  flex-shrink: 0;
+}
+
+.photo-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.author-name {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #222222;
+}
+
+.like-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  padding: 4px 6px;
+  cursor: pointer;
+  color: #2563eb;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  border-radius: 4px;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.like-btn:hover {
+  background-color: #eff6ff;
+}
+
+.like-btn:active {
+  transform: scale(0.95);
+}
+
+.like-icon {
+  font-size: 15px;
+}
+
+.like-count {
+  color: #111827;
+  font-weight: 600;
+}
+
+.gallery-header {
+  position: sticky;
+  top: 48px;
+  padding-top: 12px;
+}
+
+.gallery-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  color: #333333;
+}
+
+.status-text,
+.status-box {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  color: #6b7280;
+  margin: 8px 0;
+}
+
+.error-text {
+  color: #b91c1c;
+}
+
+.retry-btn {
+  margin-top: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.scroll-sentinel {
+  height: 12px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .page-wrapper {
+    flex-direction: column-reverse;
+    padding: 20px 16px 60px;
+    gap: 24px;
+  }
+
+  .gallery-header {
+    position: static;
+    padding-top: 0;
+  }
+
+  .photo-thumb {
+    width: 135px;
+    height: 95px;
+  }
+}
